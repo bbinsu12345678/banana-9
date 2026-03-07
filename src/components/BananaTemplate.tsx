@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useMemo } from "react";
 import { generateBusinessList } from "@/utils/generator";
 import { FaqData } from "@/data/faqs"; // Import type
+import CompetitorStyleBusinessList from "./CompetitorStyleBusinessList";
 
 interface BananaTemplateProps {
     region: string; // "전주시 완산구 삼천동3가" (Full Name)
@@ -264,6 +265,27 @@ export default function BananaTemplate({ region, keyword, lat = 37.5665, lng = 1
                     </div>
                 </div>
             </section>
+
+            {/* SECTION: 경쟁사 스타일 업체 목록 (SEO 강화) */}
+            <section className="py-12 bg-white">
+                <div className="container mx-auto">
+                    <div className="text-center mb-8">
+                        <h2 className="text-2xl font-black mb-2">
+                            <span style={{ color: "#2F4F4F" }}>첨단 장비</span> {region} {keyword} 전문 업체
+                        </h2>
+                        <p className="text-sm text-gray-600">
+                            {region} 지역 {keyword} 검색 결과 상위 10개 업체
+                        </p>
+                    </div>
+                    <CompetitorStyleBusinessList
+                        region={region}
+                        keyword={keyword}
+                        businesses={businesses}
+                        pageNumber={1}
+                    />
+                </div>
+            </section>
+
 
             {/* Optimize below fold content visibility */}
             <div style={{ contentVisibility: 'auto' }}>

@@ -1,4 +1,4 @@
-﻿# 바나나배관 - 전북 전남 광주 배관막힘 전문
+# 전주배관테크 - 전북 전남 광주 배관막힘 전문
 # robots.txt - 2026년 최신 SEO 표준 적용
 
 # 모든 검색엔진 허용
@@ -58,7 +58,7 @@ User-agent: Claude-Web
 Allow: /
 
 # Sitemap 위치
-Sitemap: https://bananajeonju.netlify.app/sitemap.xml
+Sitemap: https://banana-9.vercel.app/sitemap.xml
 
 # 크롤링 권장사항
 # - 모든 페이지는 모바일 친화적으로 제작됨
